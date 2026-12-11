@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hello, I'm Alice 👋
 
-<!--
-**luveoa/luveoa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning C++ and Lua, and I enjoy reverse engineering and low-level stuff.
 
-Here are some ideas to get you started:
+## About me
+- Based in Finland (UTC+2 / UTC+3)
+- Languages: C++, Lua, a bit of C#
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Reverse engineering
+- Low-level programming
+- Game development and modding
+
+<p align="center">
+  <img src="./profile.gif" width="300" alt="Reze">
+</p>
